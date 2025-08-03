@@ -31,26 +31,23 @@ public class _2_AddTwoNumbers : IProblem, ISolver
         switch (caseNumber)
         {
             case 1:
-                _l1 = ListNode.FromArray(new[] { 2, 4, 3 });
-                _l2 = ListNode.FromArray(new[] { 5, 6, 4 });
+                _l1 = ListNode.FromArray([2, 4, 3]);
+                _l2 = ListNode.FromArray([5, 6, 4]);
                 break;
             case 2:
-                _l1 = ListNode.FromArray(new[] { 0 });
-                _l2 = ListNode.FromArray(new[] { 0 });
+                _l1 = ListNode.FromArray([0]);
+                _l2 = ListNode.FromArray([0]);
                 break;
             case 3:
-                _l1 = ListNode.FromArray(new[] { 9, 9, 9, 9, 9, 9, 9 });
-                _l2 = ListNode.FromArray(new[] { 9, 9, 9, 9 });
+                _l1 = ListNode.FromArray([9, 9, 9, 9, 9, 9, 9]);
+                _l2 = ListNode.FromArray([9, 9, 9, 9]);
                 break;
-            default:
-                throw new ArgumentException("Invalid case number");
         }
     }
 
     public void Solve()
     {
-        var resultNode = AddTwoNumbers(_l1, _l2);
-        Console.WriteLine(resultNode);
+        Console.WriteLine(AddTwoNumbers(_l1, _l2));
     }
 
     private ListNode AddTwoNumbers(ListNode l1, ListNode l2)
