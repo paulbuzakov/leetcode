@@ -2,7 +2,7 @@ using LeetCode.Solver.Common;
 
 namespace LeetCode.Solver.Problems;
 
-public class _2_AddTwoNumbers : IProblem, ISolver
+public class _0002_AddTwoNumbers : IProblem, ISolver
 {
     private ListNode _l1;
     private ListNode _l2;
@@ -19,7 +19,7 @@ public class _2_AddTwoNumbers : IProblem, ISolver
 
         foreach (var caseNumber in cases)
         {
-            var solver = new _2_AddTwoNumbers();
+            var solver = new _0002_AddTwoNumbers();
 
             solver.Setup(caseNumber);
             solver.Solve();
@@ -47,7 +47,10 @@ public class _2_AddTwoNumbers : IProblem, ISolver
 
     public void Solve()
     {
-        Console.WriteLine(AddTwoNumbers(_l1, _l2));
+        Console.WriteLine($"Case #{Number}: {Title}");
+        Console.WriteLine($"Description: {Description}");
+        Console.WriteLine($"Input: l1 = {_l1}, l2 = {_l2}");
+        Console.WriteLine($"Output: {AddTwoNumbers(_l1, _l2)}");
     }
 
     private ListNode AddTwoNumbers(ListNode l1, ListNode l2)

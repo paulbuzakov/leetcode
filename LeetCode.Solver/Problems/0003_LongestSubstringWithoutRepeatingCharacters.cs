@@ -2,7 +2,7 @@ using LeetCode.Solver.Common;
 
 namespace LeetCode.Solver.Problems;
 
-public class _3_LongestSubstringWithoutRepeatingCharacters : IProblem, ISolver
+public class _0003_LongestSubstringWithoutRepeatingCharacters : IProblem, ISolver
 {
     private string _s;
 
@@ -19,7 +19,7 @@ public class _3_LongestSubstringWithoutRepeatingCharacters : IProblem, ISolver
 
         foreach (var caseNumber in cases)
         {
-            var solver = new _3_LongestSubstringWithoutRepeatingCharacters();
+            var solver = new _0003_LongestSubstringWithoutRepeatingCharacters();
             solver.Setup(caseNumber);
             solver.Solve();
         }
@@ -61,7 +61,10 @@ public class _3_LongestSubstringWithoutRepeatingCharacters : IProblem, ISolver
 
     public void Solve()
     {
-        Console.WriteLine(LengthOfLongestSubstring(_s));
+        Console.WriteLine($"Case #{Number}: {Title}");
+        Console.WriteLine($"Description: {Description}");
+        Console.WriteLine($"Input: s = \"{_s}\"");
+        Console.WriteLine($"Output: {LengthOfLongestSubstring(_s)}");
     }
 
     public int LengthOfLongestSubstring(string s)

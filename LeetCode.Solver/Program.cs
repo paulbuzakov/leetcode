@@ -1,4 +1,5 @@
 ﻿using LeetCode.Solver.Problems;
 
-// _2_AddTwoNumbers.Run();
-// _3_LongestSubstringWithoutRepeatingCharacters.Run();
+_0001_TwoSum.Run();
+_0002_AddTwoNumbers.Run();
+_0003_LongestSubstringWithoutRepeatingCharacters.Run();
